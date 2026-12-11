@@ -1,1 +1,6 @@
 external/*
+*.exe
+*.o
+
+.vscode/*
+build/*
